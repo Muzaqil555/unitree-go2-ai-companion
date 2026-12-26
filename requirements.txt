@@ -1,0 +1,7 @@
+mujoco>=4.1.0
+mujoco-studio>=4.1.0
+numpy>=2.0.0
+opencv-python-headless>=4.10.0
+pillow>=10.0.0
+# For real Unitree Go2 EDU hardware (Ubuntu / Jetson Orin), install unitree_sdk2py:
+# https://github.com/unitreerobotics/unitree_sdk2_python

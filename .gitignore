@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+go2_logs/
+*.csv
+models/board_texture.png
+models/owner_avatar_tex.png
+models/stranger_avatar_tex.png
+.DS_Store
+Thumbs.db
